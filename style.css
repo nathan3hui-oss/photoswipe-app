@@ -1,0 +1,11 @@
+:root { color-scheme: light dark; --accent: #3b6fe0; }
+body { font: 17px/1.7 -apple-system, "PingFang SC", "Hiragino Sans GB", sans-serif; max-width: 720px; margin: 0 auto; padding: 40px 22px 80px; }
+header { display: flex; align-items: center; gap: 16px; margin-bottom: 8px; }
+header img { width: 72px; height: 72px; border-radius: 16px; }
+h1 { font-size: 28px; margin: 0; }
+h2 { font-size: 20px; margin-top: 36px; }
+a { color: var(--accent); }
+nav { margin: 8px 0 28px; font-size: 15px; }
+nav a { margin-right: 16px; }
+.muted { opacity: .65; font-size: 14px; }
+hr { border: none; border-top: 1px solid rgba(127,127,127,.3); margin: 48px 0 24px; }
